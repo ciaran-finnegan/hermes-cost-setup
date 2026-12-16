@@ -1,0 +1,13 @@
+Please set up cost controls for me using the hermes-cost-setup skill.
+
+1. Install it:
+   hermes skills install ciaran-finnegan/hermes-cost-setup/skills/hermes-cost-setup --yes
+   If the security scan blocks the install, stop and tell me. Do not force it.
+   If it fails for any other reason, tell me why, then run
+   git clone https://github.com/ciaran-finnegan/hermes-cost-setup
+   and follow skills/hermes-cost-setup/SKILL.md from that copy.
+2. Load the skill "hermes-cost-setup" and follow it exactly, one step at a time.
+
+I'm not technical. Explain things in plain language, ask me one question at a time, and ask before anything that costs money, signs me in or out, or changes my main model. Never ask me to type passwords or keys into this chat.
+
+If a step fails or doesn't match what you see, follow the skill's "Reporting problems" section: show me the report first, and post it only if I say yes.
